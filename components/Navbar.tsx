@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-
+import Image from "next/image";
 gsap.registerPlugin(ScrollTrigger);
 
 const LINKS = [
@@ -18,7 +18,6 @@ const LINKS = [
 export default function Navbar() {
   const navRef     = useRef<HTMLElement>(null);
   const menuRef    = useRef<HTMLDivElement>(null);
-  const overlayRef = useRef<HTMLDivElement>(null);
   const menuLinksRef = useRef<HTMLDivElement>(null);
 
   const [menuOpen,  setMenuOpen]  = useState(false);
@@ -94,7 +93,6 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [menuOpen, closeMenu]);
 
-  const isLight = !scrolled; // transparent over hero → use dark text on light bg
 
   return (
     <>
@@ -121,15 +119,19 @@ export default function Navbar() {
 
             {/* ── Logo ────────────────────────────────────── */}
            <button
-          onClick={() => handleNavClick("#hero")}
+          onClick={() => scrollTo("#hero")}
           className="flex items-center group"
           aria-label="Back to top"
         >
-          <img
+          <Image
             src="/logo.png"
-            alt="SAMX Logo"
-            className="h-12 md:h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            alt="logo"
+                        className="h-12 md:h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+
+            width={120}
+            height={60}
           />
+          
         </button>
 
             {/* ── Desktop nav links ────────────────────────── */}
