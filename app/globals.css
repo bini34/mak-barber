@@ -2,26 +2,260 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ─── Root variables ─────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #F7F3EC;
+  --color-beige: #EDE8DC;
+  --color-charcoal: #1A1A1A;
+  --color-gold: #C9A14A;
+  --color-red: #B0231F;
+  --color-warm-gray: #8A8275;
+  --color-dark-beige: #D4CCBC;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Base ──────────────────────────────────────────── */
+html {
+  background-color: var(--color-cream);
+  scroll-behavior: auto;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+  cursor: none;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@media (hover: none) {
+  body { cursor: auto; }
+}
+
+/* ─── Grain texture overlay ──────────────────────────── */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.055'/%3E%3C/svg%3E");
+  background-size: 300px 300px;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ─── Selection ─────────────────────────────────────── */
+::selection {
+  background: var(--color-gold);
+  color: var(--color-cream);
+}
+
+/* ─── Scrollbar ─────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
+::-webkit-scrollbar-thumb { background: var(--color-gold); border-radius: 2px; }
+
+/* ─── Custom cursor ─────────────────────────────────── */
+.cursor-dot {
+  position: fixed;
+  top: 0; left: 0;
+  width: 8px; height: 8px;
+  background: var(--color-charcoal);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  width: 44px; height: 44px;
+  border: 1.5px solid var(--color-gold);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-label {
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  transform: translate(20px, 12px);
+  opacity: 0;
+  white-space: nowrap;
+}
+
+/* ─── Gold divider ──────────────────────────────────── */
+.gold-line {
+  width: 48px;
+  height: 2px;
+  background: var(--color-gold);
+  display: block;
+}
+
+/* ─── Section label ─────────────────────────────────── */
+.section-label {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* ─── Magnetic / primary buttons ─────────────────────── */
+.magnetic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: none;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: var(--color-charcoal);
+  color: var(--color-cream);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 1.1rem 2.8rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: none;
+  transition: box-shadow 0.3s;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 10px 40px rgba(26, 26, 26, 0.25);
+}
+
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-cream);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 1.1rem 2.8rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: none;
+  transition: box-shadow 0.3s, opacity 0.2s;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--color-gold);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  border-radius: 9999px;
+  border: 1.5px solid var(--color-gold);
+  cursor: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-outline-gold:hover {
+  background: var(--color-gold);
+  color: var(--color-cream);
+}
+
+/* ─── Preloader ─────────────────────────────────────── */
+.preloader {
+  position: fixed;
+  inset: 0;
+  background: var(--color-charcoal);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ─── Clip-path reveal helper ───────────────────────── */
+.clip-reveal {
+  overflow: hidden;
+  display: inline-block;
+}
+
+.clip-reveal > .inner {
+  display: inline-block;
+}
+
+/* ─── Three.js canvas ───────────────────────────────── */
+.three-canvas {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ─── TikTok track scrollbar ────────────────────────── */
+.tiktok-track::-webkit-scrollbar { display: none; }
+
+/* ─── Gallery horizontal track ──────────────────────── */
+.gallery-track {
+  display: flex;
+  gap: 1.5rem;
+  will-change: transform;
+}
+
+.gallery-item {
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  cursor: none;
+}
+
+/* ─── Step animation ────────────────────────────────── */
+.step-enter {
+  animation: stepEnter 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes stepEnter {
+  from { opacity: 0; transform: translateX(32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ─── Lightbox ──────────────────────────────────────── */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 26, 26, 0.96);
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: none;
+}
+
+/* ─── Review card ───────────────────────────────────── */
+.review-track {
+  display: flex;
+  gap: 1.5rem;
+  will-change: transform;
+}
+
+/* ─── Reduced-motion fallback ────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
+  html { scroll-behavior: auto; }
+  body::before { display: none; }
 }
