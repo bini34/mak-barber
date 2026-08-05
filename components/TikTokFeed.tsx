@@ -20,7 +20,7 @@ function TikTokCard({ videoId, index }: { videoId: string; username: string; ind
         scrolling="no"
         allowFullScreen
         allow="encrypted-media; autoplay"
-        title={`MAK Barber Shop TikTok video ${index + 1}`}
+        title={`Mo Men's Salon & Spa TikTok video ${index + 1}`}
         loading="lazy"
       />
     </div>
@@ -89,7 +89,7 @@ export default function TikTokFeed() {
             data-cursor="Follow"
             className="inline-flex items-center gap-2 font-sans text-sm text-warm-gray hover:text-charcoal transition-colors tracking-wider"
           >
-            <span>@makbarbershop</span>
+            <span>@momens_salon_spa</span>
             <span className="text-gold">→</span>
           </a>
         </div>

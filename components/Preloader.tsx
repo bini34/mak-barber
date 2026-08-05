@@ -17,7 +17,6 @@ export default function Preloader({ onComplete }: PreloaderProps) {
   useEffect(() => {
     const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
-    // Letter-by-letter reveal of "MAK"
     const letters = logoRef.current?.querySelectorAll(".letter");
 
     tl.set(overlayRef.current, { opacity: 1 })

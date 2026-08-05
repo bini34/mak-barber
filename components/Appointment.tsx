@@ -100,10 +100,7 @@ function Step1({ selected, onSelect }: { selected: Haircut | null; onSelect: (h:
                 {haircut.description}
               </p>
               <div className="flex items-center justify-between">
-                <span className={`font-display text-2xl ${selected?.id === haircut.id ? "text-gold" : "text-charcoal"}`}>
-                  ${haircut.price}
-                </span>
-                <span className={`font-sans text-xs tracking-wider ${selected?.id === haircut.id ? "text-gold/70" : "text-warm-gray"}`}>
+                <span className={`font-sans text-xs tracking-wider uppercase ${selected?.id === haircut.id ? "text-gold/70" : "text-warm-gray"}`}>
                   {haircut.duration}
                 </span>
               </div>
@@ -125,10 +122,10 @@ function Step2({
   return (
     <div className="step-enter">
       <h3 className="font-display text-charcoal text-center mb-2" style={{ fontSize: "clamp(36px, 5vw, 56px)" }}>
-        SELECT YOUR BARBER
+        SELECT YOUR SPECIALIST
       </h3>
       <p className="font-sans text-warm-gray text-center text-sm mb-10">
-        {available.length} barber{available.length !== 1 ? "s" : ""} available for this service
+        {available.length} specialist{available.length !== 1 ? "s" : ""} available for this service
       </p>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -347,10 +344,10 @@ function Step4({
   haircut: Haircut; barber: Barber; date: Date; time: string; onConfirm: () => void;
 }) {
   const message = encodeURIComponent(
-    `Hello MAK Barber Shop! 👋\n\n` +
+    `Hello Mo Men's Salon & Spa! 👋\n\n` +
     `I'd like to book an appointment:\n\n` +
-    `✂️  Service: ${haircut.name} ($${haircut.price} · ${haircut.duration})\n` +
-    `👤  Barber: ${barber.name}\n` +
+    `✂️  Service: ${haircut.name} (${haircut.duration})\n` +
+    `👤  Specialist: ${barber.name}\n` +
     `📅  Date: ${formatDate(date)}\n` +
     `⏰  Time: ${time}\n\n` +
     `My name is ___. Please confirm my booking. Thank you!`
@@ -359,11 +356,11 @@ function Step4({
   const whatsappUrl = `https://wa.me/${SHOP_INFO.phone.replace(/\D/g, "")}?text=${message}`;
 
   const summaryItems = [
-    { label: "Service",  value: `${haircut.name} · $${haircut.price}` },
-    { label: "Duration", value: haircut.duration },
-    { label: "Barber",   value: `${barber.name} — ${barber.role}` },
-    { label: "Date",     value: formatDate(date) },
-    { label: "Time",     value: time },
+    { label: "Service",    value: haircut.name },
+    { label: "Duration",   value: haircut.duration },
+    { label: "Specialist", value: `${barber.name} — ${barber.role}` },
+    { label: "Date",       value: formatDate(date) },
+    { label: "Time",       value: time },
   ];
 
   return (
@@ -395,8 +392,8 @@ function Step4({
         <div className="h-px bg-gold/20 my-5" />
 
         <div className="flex items-center justify-between">
-          <span className="font-sans text-xs text-warm-gray uppercase tracking-widest">Total</span>
-          <span className="font-display text-3xl text-gold">${haircut.price}</span>
+          <span className="font-sans text-xs text-warm-gray uppercase tracking-widest">Pricing</span>
+          <span className="font-sans text-sm text-gold">Confirmed at appointment</span>
         </div>
       </div>
 

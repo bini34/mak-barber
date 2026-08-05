@@ -215,7 +215,7 @@ export default function Navbar() {
       >
         {/* Top bar inside menu */}
         <div className="flex items-center justify-between px-6 h-[72px] border-b border-beige flex-shrink-0">
-          <span className="font-display text-[28px] text-charcoal tracking-wide">MAK</span>
+          <span className="font-display text-[22px] text-charcoal tracking-wide">MO MEN&apos;S</span>
           <button
             onClick={closeMenu}
             aria-label="Close menu"
@@ -244,7 +244,7 @@ export default function Navbar() {
             >
               {link.label === "Book Now" ? (
                 <span className="inline-block font-sans text-sm font-semibold tracking-[0.25em] uppercase text-cream bg-charcoal rounded-full px-8 py-4 w-full text-center">
-                  ✂ Book Your Cut
+                  Book an Appointment
                 </span>
               ) : (
                 <div className="flex items-center justify-between">
@@ -263,7 +263,7 @@ export default function Navbar() {
         {/* Footer strip */}
         <div className="px-8 py-6 border-t border-beige flex items-center justify-between flex-shrink-0">
           <p className="font-sans text-xs text-warm-gray tracking-wide">
-            Sharp Looks. Real Craft.
+            Premium Men&apos;s Grooming &amp; Spa
           </p>
           <div className="flex gap-4">
             <a href="#" data-cursor="Instagram" className="font-sans text-xs text-warm-gray hover:text-gold transition-colors">IG</a>

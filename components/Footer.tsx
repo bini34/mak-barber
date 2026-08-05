@@ -88,10 +88,10 @@ export default function Footer() {
         aria-hidden="true"
       >
         <span
-          className="font-display text-[25vw] leading-none select-none"
+          className="font-display text-[18vw] leading-none select-none"
           style={{ color: "rgba(255,255,255,0.025)", lineHeight: 0.8 }}
         >
-          MAK
+          MO MEN&apos;S
         </span>
       </div>
 
@@ -99,11 +99,11 @@ export default function Footer() {
 
         {/* Logo / brand block */}
         <div ref={logoRef} className="text-center mb-20">
-          <p className="font-display text-cream" style={{ fontSize: "clamp(48px, 8vw, 100px)", lineHeight: 0.9 }}>
-            MAK BARBER SHOP
+          <p className="font-display text-cream" style={{ fontSize: "clamp(36px, 6vw, 80px)", lineHeight: 0.9 }}>
+            MO MEN&apos;S SALON &amp; SPA
           </p>
           <p className="font-serif text-warm-gray italic mt-3 text-lg">
-            Sharp Looks. Real Craft.
+            Premium Men&apos;s Grooming &amp; Wellness
           </p>
         </div>
 
@@ -163,7 +163,7 @@ export default function Footer() {
                 <span className="w-8 h-8 rounded-full bg-cream/10 group-hover:bg-gold/20 flex items-center justify-center transition-colors">
                   <InstagramIcon />
                 </span>
-                @makbarbershop
+                @momens_salon_spa
               </a>
 
               <a
@@ -176,7 +176,7 @@ export default function Footer() {
                 <span className="w-8 h-8 rounded-full bg-cream/10 group-hover:bg-gold/20 flex items-center justify-center transition-colors">
                   <TikTokIcon />
                 </span>
-                @makbarbershop
+                @momens_salon_spa
               </a>
 
               <a
@@ -200,7 +200,7 @@ export default function Footer() {
                 data-cursor="Book"
                 className="magnetic-btn btn-gold w-full"
               >
-                Book Your Cut
+                Book Now
               </button>
             </div>
           </div>
@@ -210,10 +210,10 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-cream/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="font-sans text-xs text-cream/30 tracking-wider">
-            © {new Date().getFullYear()} MAK Barber Shop. All rights reserved.
+            © 2026 Mo Men&apos;s Salon &amp; Spa. All Rights Reserved.
           </p>
           <p className="font-sans text-xs text-cream/20 tracking-wider">
-            Crafted with care. Cut with precision.
+            Premium Men&apos;s Grooming &amp; Wellness · Addis Ababa, Ethiopia
           </p>
         </div>
 

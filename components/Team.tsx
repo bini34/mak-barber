@@ -184,14 +184,14 @@ export default function Team() {
         {/* Heading */}
         <div className="text-center mb-16">
           <p ref={labelRef} className="section-label mb-4">
-            The Crew
+            Our Team
           </p>
           <h2
             ref={titleRef}
             className="font-display text-charcoal leading-none"
             style={{ fontSize: "clamp(60px, 9vw, 120px)" }}
           >
-            MEET THE BARBERS
+            MEET THE SPECIALISTS
           </h2>
         </div>
 

@@ -60,7 +60,7 @@ export default function StickyBookButton() {
       className="magnetic-btn btn-gold fixed bottom-8 right-8 z-[900] shadow-2xl shadow-gold/30 select-none"
       style={{ opacity: 0 }}
     >
-      ✂ Book Now
+      Book Now
     </button>
   );
 }

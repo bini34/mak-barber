@@ -77,7 +77,7 @@ export default function LocationMap() {
             className="font-display text-charcoal leading-none"
             style={{ fontSize: "clamp(52px, 8vw, 110px)" }}
           >
-            VISIT THE SHOP
+            VISIT US
           </h2>
         </div>
 
@@ -119,7 +119,7 @@ export default function LocationMap() {
             {/* CTA buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SHOP_INFO.address)}`}
+                href="https://www.google.com/maps?q=8.995747451715827,38.78799885405752"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="Maps"
@@ -150,8 +150,8 @@ export default function LocationMap() {
                 </svg>
               </div>
               <p className="font-sans text-sm text-warm-gray leading-snug">
-                Located in the heart of the city.<br />
-                Street parking available on Main St.
+                Located in Addis Ababa, Ethiopia.<br />
+                Call or WhatsApp us for exact directions.
               </p>
             </div>
           </div>
@@ -169,7 +169,7 @@ export default function LocationMap() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="MAK Barber Shop location on Google Maps"
+              title="Mo Men's Salon & Spa location on Google Maps"
             />
 
             {/* Gold frame accent */}

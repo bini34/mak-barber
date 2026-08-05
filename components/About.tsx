@@ -113,7 +113,7 @@ export default function About() {
         aria-hidden="true"
         style={{ opacity: 0.35, lineHeight: 1 }}
       >
-        MAK
+        MO
       </span>
 
       <div className="container mx-auto px-6 lg:px-16 max-w-7xl">
@@ -125,7 +125,7 @@ export default function About() {
               {/* TODO: Replace with real shop interior photo */}
               <Image
                 src="/mak.png"
-                alt="MAK Barber Shop interior"
+                alt="Mo Men's Salon & Spa interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -146,7 +146,7 @@ export default function About() {
           {/* ── Text column ──────────────────────────── */}
           <div className="order-1 lg:order-2">
             <p ref={labelRef} className="section-label mb-5">
-              Our Story
+              About Mo Men&apos;s Salon &amp; Spa
             </p>
 
             <h2
@@ -154,7 +154,7 @@ export default function About() {
               className="font-display leading-none text-charcoal mb-8"
               style={{ fontSize: "clamp(52px, 7vw, 96px)", lineHeight: 0.9 }}
             >
-              MORE THAN A HAIRCUT
+              COMPLETE GROOMING &amp; WELLNESS
             </h2>
 
             <span className="gold-line mb-8 block" />
@@ -163,18 +163,20 @@ export default function About() {
               ref={body1Ref}
               className="font-sans text-warm-gray text-lg leading-relaxed mb-5"
             >
-              At MAK Barber Shop, we believe a great cut is more than scissor
-              work — it&apos;s craftsmanship, care, and connection. Since 2015,
-              we&apos;ve been transforming not just hair, but confidence.
+              Mo Men&apos;s Salon &amp; Spa is a premier grooming and wellness
+              destination for men in Addis Ababa. Combining traditional
+              barbering techniques with contemporary spa treatments, we provide
+              a complete grooming experience under one roof.
             </p>
 
             <p
               ref={body2Ref}
               className="font-sans text-warm-gray text-lg leading-relaxed mb-14"
             >
-              Every appointment is a personalized experience. We take time to
-              understand your style, your face, your story — then we deliver
-              something exceptional, every single time.
+              Our experienced professionals specialize in precision haircuts,
+              beard styling, skincare, scalp treatments, and wellness services —
+              all delivered in a comfortable, male-focused environment with
+              exceptional attention to hygiene and detail.
             </p>
 
             {/* Stats */}

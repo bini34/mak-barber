@@ -105,10 +105,10 @@ export default function Hero({ onBookClick }: HeroProps) {
         <h1
           ref={titleRef}
           className="font-display leading-none tracking-wide text-cream select-none opacity-100"
-          style={{ fontSize: "clamp(56px, 11vw, 160px)", lineHeight: 0.9 }}
-          aria-label="MAK BARBER SHOP"
+          style={{ fontSize: "clamp(42px, 8.5vw, 130px)", lineHeight: 0.9 }}
+          aria-label="MO MEN'S SALON & SPA"
         >
-          MAK BARBER SHOP
+          MO MEN&apos;S SALON &amp; SPA
         </h1>
 
         {/* Tagline */}
@@ -116,7 +116,7 @@ export default function Hero({ onBookClick }: HeroProps) {
           ref={taglineRef}
           className="font-serif text-xl md:text-2xl text-cream italic mt-6"
         >
-          Sharp Looks. Real Craft.
+          Premium Men&apos;s Grooming &amp; Spa Experience in Addis Ababa
         </p>
 
         {/* Book button */}
@@ -124,10 +124,10 @@ export default function Hero({ onBookClick }: HeroProps) {
           ref={ctaRef}
           onClick={onBookClick}
           data-cursor="Book"
-          aria-label="Book your haircut appointment"
+          aria-label="Book your appointment at Mo Men's Salon & Spa"
           className="magnetic-btn btn-gold mt-10 pointer-events-auto"
         >
-          Book Your Cut
+          Book an Appointment
         </button>
       </div>
 

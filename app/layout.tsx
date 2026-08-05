@@ -22,13 +22,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "MAK Barber Shop — Sharp Looks. Real Craft.",
+  title: "Mo Men's Salon & Spa | Premium Men's Grooming in Addis Ababa",
   description:
-    "Premium barbershop experience. Expert fades, classic cuts, hot shaves. Book your appointment today.",
-  keywords: ["barbershop", "haircut", "fade", "barber", "MAK", "men's grooming"],
+    "Mo Men's Salon & Spa offers premium haircuts, beard grooming, spa treatments, scalp care, and professional men's grooming services in Addis Ababa. Book your appointment today.",
+  keywords: ["men's salon", "barbershop", "haircut", "beard grooming", "spa", "Addis Ababa", "men's grooming", "scalp treatment", "hot towel shave"],
   openGraph: {
-    title: "MAK Barber Shop",
-    description: "Sharp Looks. Real Craft.",
+    title: "Mo Men's Salon & Spa",
+    description: "Premium Men's Grooming & Spa Experience in Addis Ababa.",
     type: "website",
   },
 };
