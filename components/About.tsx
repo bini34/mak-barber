@@ -124,7 +124,7 @@ export default function About() {
             <div ref={imageRef} className="absolute inset-0 overflow-hidden rounded-2xl">
               {/* TODO: Replace with real shop interior photo */}
               <Image
-                src="/mak.png"
+                src="/mo.png"
                 alt="Mo Men's Salon & Spa interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
