@@ -89,7 +89,7 @@ export default function TikTokFeed() {
             data-cursor="Follow"
             className="inline-flex items-center gap-2 font-sans text-sm text-warm-gray hover:text-charcoal transition-colors tracking-wider"
           >
-            <span>@momens_salon_spa</span>
+            <span>@mospa_addis</span>
             <span className="text-gold">→</span>
           </a>
         </div>
@@ -107,11 +107,6 @@ export default function TikTokFeed() {
           ))}
         </div>
 
-        {/* Note about placeholder IDs */}
-        <p className="mt-8 text-center font-sans text-xs text-warm-gray/60">
-          {/* TODO: Remove this note once real TikTok video IDs are added */}
-          Videos will load once real TikTok IDs are configured in <code>lib/data.ts</code>
-        </p>
 
       </div>
     </section>

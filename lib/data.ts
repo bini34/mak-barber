@@ -266,12 +266,12 @@ export const GALLERY_IMAGES = [
 
 // ── TikTok video IDs ──────────────────────────────────────
 export const TIKTOK_VIDEOS = [
-  { id: "7603040595371740434", username: "momens_salon_spa" },
-  { id: "7555454843918290188", username: "momens_salon_spa" },
-  { id: "7643881074224925960", username: "momens_salon_spa" },
-  { id: "7624499549641526535", username: "momens_salon_spa" },
-  { id: "7617075675983334664", username: "momens_salon_spa" },
-  { id: "7605610220827561234", username: "momens_salon_spa" },
+  { id: "7232550168904699142", username: "mospa_addis" },
+  { id: "7668919457296698632", username: "mospa_addis" },
+  { id: "7630781278685596946", username: "mospa_addis" },
+  { id: "7591149564917222668", username: "mospa_addis" },
+  { id: "7437154888905182520", username: "mospa_addis" },
+  { id: "7349194901503986950", username: "mospa_addis" },
 ];
 
 // ── Shop info ─────────────────────────────────────────────
@@ -288,7 +288,7 @@ export const SHOP_INFO = {
     "https://maps.google.com/maps?q=8.995747451715827,38.78799885405752&z=17&output=embed",
   socials: {
     instagram: "https://instagram.com/momens_salon_spa",
-    tiktok: "https://tiktok.com/@momens_salon_spa",
+    tiktok: "https://tiktok.com/@mospa_addis",
     whatsapp: "https://wa.me/251921995969",
   },
 };
