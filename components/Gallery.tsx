@@ -136,23 +136,7 @@ export default function Gallery() {
         </div>
 
         {/* Mobile fallback: touch-scrollable grid */}
-        <div className="md:hidden grid grid-cols-2 gap-3 px-6 pb-16">
-          {GALLERY_IMAGES.map((img) => (
-            <div
-              key={img.id}
-              className="gallery-item relative aspect-square"
-              onClick={() => setLightbox(img)}
-            >
-              <Image
-                src={img.src}
-                alt={img.alt}
-                fill
-                className="object-cover"
-                sizes="50vw"
-              />
-            </div>
-          ))}
-        </div>
+      
       </section>
 
       {/* ── Lightbox ─────────────────────────────── */}
